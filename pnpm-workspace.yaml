@@ -169,7 +169,7 @@ catalog:
   postcss-import: ^16.1.1
   postcss-preset-env: ^10.2.4
   postcss-scss: ^4.0.9
-  prettier: ^3.6.2
+  prettier: ^3.8.1
   prettier-plugin-tailwindcss: ^0.7.1
   prismjs: ^1.29.0
   publint: ^0.3.12
